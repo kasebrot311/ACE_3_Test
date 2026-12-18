@@ -2,6 +2,7 @@
 import streamlit as st 
 
 st.title("ACE-3 Test")
+st.caption("Enter the scores for the ACE-3 test to find out the results of the test and get a recommendation")
 
 #Validate score function 
 def validate_score(value, maximum):
@@ -19,8 +20,8 @@ def validate_score(value, maximum):
 #question function
 def request_score(category, maximum):
     while True:
-        value = input(f"What is the {category} score? (0-{maximum})")
-
+        value = st.number_input(
+            label=f"What is the {category} score? (0-{maximum})"
         try:
             vvalue = validate_score(value, maximum)
             return vvalue
@@ -53,7 +54,7 @@ def main():
 
     #empty dictionary to store answers 
     user_answers = {}
-
+    
     #loop through the categories with maximums 
     for category, maximum in limits.items():
         user_answers[category] = request_score(category, maximum)
