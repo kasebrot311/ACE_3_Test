@@ -7,10 +7,8 @@ st.caption("Enter the scores for the ACE-3 test to find out the results of the t
 #Validate score function 
 def validate_score(value, maximum):
 
-    if not value.isdigit():
+    if not isinstance(value, int):
         raise ValueError("Not an integer! Please enter an integer.")
-    else:
-        value = int(value)
 
     if not (0 <= value <= maximum):
         raise ValueError(f"Please enter a score between 0 and {maximum}. ")
