@@ -30,16 +30,16 @@ def request_score(category, maximum):
 
 #answer function
 def evaluate_score(ace_score):
-    print("The ACE score is:", ace_score)
+    st.subheader (f"The ACE score is: {ace_score}/100")
 
     if ace_score > 88:
-        print("The ACE score is within the normal range.")
+        st.success("The ACE score is within the normal range.")
 
     elif ace_score > 83:
-        print("The ACE score is borderline or inconclusive. Further evaluation is needed.")
+        st.warning("The ACE score is borderline or inconclusive. Further evaluation is needed.")
 
     else:
-        print("The ACE score is below the normal range. Further clinical assessment may be needed.")
+        st.error("The ACE score is below the normal range. Further clinical assessment may be needed.")
 
 #define main function
 def main():
