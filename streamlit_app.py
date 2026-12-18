@@ -60,8 +60,8 @@ def main():
         user_answers[category] = request_score(category, maximum)
 
     #calculate the total 
-    ace_score = sum(user_answers.values())
-
-    evaluate_score(ace_score)
-
+    if st.button("Calculate Results"): 
+        ace_score = sum(user_answers.values())
+        evaluate_score(ace_score)
+    
 main()
