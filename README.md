@@ -26,34 +26,46 @@ I used Streamlit to host and visualise the programme.
 I used a Web browser to access the completed Streamlit app. 
 
 ## code flow 
-### 1. import streamlit
+### 1. Import streamlit
 Firstly the app installs streamlist as st to use throughout the app, for app visualisation.
 It creates the title and caption of the app. 
 
-### 2. question function
+### 2. Question Function
 Secondly I set up a function that creates the questions of the website.
 It repeats the question for each of the 5 skill caregories, and sets a maximum.
 Using the streamlit functionality it restricts user input to whole numbers between 0 and the maximum set.
 
-### 3. Answer function 
+### 3. Answer Function 
 This defines the total results, and gives a recommendation based on the score. 
 It has three answer options: 
 
 **89-100 - Results within normal range**
 
 ![Score in normal range](guide-assets/normal_range.png)
+
 **Figure 2:** User Screenshot showing the message display when score is 89-100 - results within normal range
 
 **84-88 - Results inconclusive** 
 
 ![Score inconclusive](guide-assets/inconclusive.png)
+
 **Figure 3:** User Screenshot showing the message display when score is 84-88 - results inconclusive. 
 
 **83 and below - Results below normal range**
 
 ![Score below normal range](guide-assets/below.png)
+
 **Figure 4:** User Screenshot showing the message display when scores 83 or below - results below normal range.
 
+### 4. Main Function 
+The main part of the app sets out a dictionary that holds the five skill categories, and the upper limits that are used to determine the maximum user input for that category. 
+
+It then creates an empty dictionary to store the users answers. 
+
+Next it creates the 5 questions for the user to answer on the screen. 
+
+Lastly it calculates the total of the five skill questions when the user presses the 'calculate results' button on the bottom of the page. 
+Once the button is pressed the total score will be displayed, accompanied with the results interpretation set out in the answer function. 
 ## How the code works 
 1. imports streamlit
 2. requests user input
