@@ -14,3 +14,5 @@ Users can enter the number manually or use the ➖ or ➕ buttons to adjust.
 ## Step 3 - Calculate Results 
 Once all 5 questions have been answered you should press the 'calculate results' button on the bottom of the page. 
 This will then total the results and give a recommendation. 
+## Step 4 - update Results
+You can update the 5 score results, to refresh your calculations press the 'calculate results' button and it will refresh the calcualtion and recommendation. 
