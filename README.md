@@ -16,3 +16,4 @@ Once all 5 questions have been answered you should press the 'calculate results'
 This will then total the results and give a recommendation. 
 ## Step 4 - update Results
 You can update the 5 score results, to refresh your calculations press the 'calculate results' button and it will refresh the calcualtion and recommendation. 
+![User Guide Screenshot]
