@@ -1,21 +1,21 @@
 # ACE_3_Test
 A [Streamlit](https://docs.streamlit.io/?utm_source=chatgpt.com) app that aids with the evaluation of the Addenbrooke's Cognitive Examination 3 (ACE-3) test for cognitive impairement. 
-The users enter the scores for 5 different skill tests. 
-The programme then takes the 5 scores and totals them. 
-The total is then compared against a boundary, and message is displayed based on the total score. 
+Users enter scores for five different cognitive assessment categories.
+The programme calculates the total of these five scores out of 100.
+The total is then compared against predefined score boundaries, and a corresponding result message is displayed.
 
 # User Documentation 
 ## Step 1 - Open the app 
 Click [this link](https://ace3test-qjvdojgemlznzeuzwhqzam.streamlit.app/) to launch the app in your browser.
-## Step 2 - enter the 5 different scores 
+## Step 2 - Enter the five scores
 For each of the 5 questions enter the score. 
 Custom boundaries are in place for each question. 
 Users can enter the number manually or use the ➖ or ➕ buttons to adjust. 
 ## Step 3 - Calculate Results 
 Once all 5 questions have been answered you should press the 'calculate results' button on the bottom of the page. 
 This will then total the results and give a recommendation. 
-## Step 4 - update Results
-You can update the 5 score results, to refresh your calculations press the 'calculate results' button and it will refresh the calcualtion and recommendation. 
+## Step 4 - Update Results
+You can update the 5 score results, to refresh your calculations press the 'calculate results' button and it will refresh the calculation and recommendation. 
 ![User Screenshot](guide-assets/Ace3.png)
 **Figure 1:** User Screenshot showing the app when first loaded
 
@@ -32,10 +32,12 @@ Firstly the app imports streamlist as st to use throughout the app, for app visu
 It creates the title and caption of the app. 
 
 ### 2. Question Function
-Next, the programme uses a for loop to iterate through the five categories stored in the limits dictionary.
-For each category, it calls the question function, passing through the category name and maximum score.
-The user's answer is then stored in the user_answers dictionary.
-Using a loop means I don't have to repeat the same code five times for each category.
+The question function, request_score(), creates the input fields for the five assessment categories.
+It takes two parameters: the category name and the maximum score allowed for that category.
+The function uses Streamlit's st.number_input() to allow users to enter their scores.
+The minimum score is set to 0, while the maximum is determined by the category.
+The step value is set to 1, restricting users to whole numbers.
+The function then returns the score entered by the user.
 
 ### 3. Answer Function 
 The answer function uses if, elif and else statements to compare the total score against the defined boundaries.
@@ -65,11 +67,23 @@ Streamlit displays the results using different coloured messages:
 **Figure 4:** User Screenshot showing the message display when scores 83 or below - results below normal range.
 
 ### 4. Main Function 
-The main part of the app sets out a dictionary that holds the five skill categories, and the upper limits that are used to determine the maximum user input for that category. 
+The main function controls the overall flow of the application.
+Firstly, it creates a dictionary called limits, which stores the five assessment categories and their maximum permitted scores.
+It then creates an empty dictionary called user_answers to store the scores entered by the user.
+Next, the programme uses a for loop to iterate through the five categories stored in the limits dictionary.
+For each category, it calls the question function, passing through the category name and maximum score.
+The user's answer is then stored in the user_answers dictionary.
+Using a loop means I don't have to repeat the same code five times for each category.
+Finally, when the user presses the 'Calculate Results' button, the programme uses the sum() function to add together the five scores.
+The total is then passed to the answer function, which displays the score and corresponding interpretation.
 
-It then creates an empty dictionary to store the users answers. 
+## Running the application locally 
+To run the application locally:
+1. Ensure Python 3 is installed.
+2. Open the project folder in Visual Studio Code.
+3. Open the terminal.
+4. Install Streamlit using pip install streamlit. if not already installed]
+5. Run the application using streamlit run streamlit_app.py 
+6. The application should automatically open in a web browser.
+Once running, users can enter their scores and calculate the results.
 
-Next it creates the 5 questions for the user to answer on the screen. 
-
-Lastly it calculates the total of the five skill questions when the user presses the 'calculate results' button on the bottom of the page. 
-Once the button is pressed the total score will be displayed, accompanied with the results interpretation set out in the answer function. 
