@@ -28,7 +28,7 @@ To run the application locally, Python 3 and the Streamlit library must be insta
 
 ## code flow 
 ### 1. Import streamlit
-Firstly the app installs streamlist as st to use throughout the app, for app visualisation.
+Firstly the app imports streamlist as st to use throughout the app, for app visualisation.
 It creates the title and caption of the app. 
 
 ### 2. Question Function
