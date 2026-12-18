@@ -17,16 +17,14 @@ def validate_score(value, maximum):
 
 #question function
 def request_score(category, maximum):
-    while True:
+
         value = st.number_input(
             label=f"What is the {category} score? (0-{maximum})",
+            min_value=0,
+            max_value=maximum,
             step=1
         )
-        try:
-            vvalue = validate_score(value, maximum)
-            return vvalue
-        except ValueError as error:
-            print(error)
+            return validate_score(value, maximum)
 
 #answer function
 def evaluate_score(ace_score):
