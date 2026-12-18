@@ -6,7 +6,7 @@ The total is then compared against a boundary, and message is displayed based on
 
 # User Documentation 
 ## Step 1 - Open the app 
-Click [this link]([https://ace3test-qjvdojgemlznzeuzwhqzam.streamlit.app/]) to launch the app in your browser.
+Click [this link](https://ace3test-qjvdojgemlznzeuzwhqzam.streamlit.app/) to launch the app in your browser.
 ## Step 2 - enter the 5 different scores 
 For each of the 5 questions enter the score. 
 Custom boundaries are in place for each question. 
