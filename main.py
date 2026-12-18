@@ -1,43 +1,60 @@
-#score dictionary with upper limits
-limits = {
-    "Attention"     : 18,
-    "Memory"        : 26,
-    "Fluency"       : 14,
-    "Language"      : 26,
-    "Visospatial"   : 16 
-    }
+#Validate score function 
+def validate_score(value, maximum):
 
-#empty dictionary to store answers 
-user_answers = {}
+    if not value.isdigit():
+        raise ValueError("Not an integer! Please enter an integer.")
+    else:
+        value = int(value)
 
-#loop through the categories with maximums 
-for category, maximum in limits.items():
+    if not (0 <= value <= maximum):
+        raise ValueError(f"Please enter a score between 0 and {maximum}. ")
 
+    return value
+
+#question loop
+def request_score(category, maximum):
     while True:
+        value = input(f"What is the {category} score? (0-{maximum})")
+
         try:
-            limits = int(input(f"What is the {category} score? (0-{maximum}): "))
+            vvalue = validate_score(value, maximum)
+            return vvalue
+        except ValueError as error:
+            print(error)
 
-            if 0 <= limits <= maximum:
-                user_answers[category] = limits
-                break
+#answer loop
+def evaluate_score(ace_score):
+    print("The ACE score is:", ace_score)
 
-            else:
-                print(f"Please enter a score between 0 and {maximum}.")
+    if ace_score > 88:
+        print("The ACE score is within the normal range.")
 
-        except ValueError:
-            print("Not an integer! Please enter an integer.")
+    elif ace_score > 83:
+        print("The ACE score is borderline or inconclusive. Further evaluation is needed.")
 
-#calculate the total 
-ace_score = sum(user_answers.values())
+    else:
+        print("The ACE score is below the normal range. Further clinical assessment may be needed.")
 
-# Display the result
-print("The ACE score is:", ace_score)
+def main():
+    #score dictionary with upper limits
+    limits = {
+        "Attention"     : 18,
+        "Memory"        : 26,
+        "Fluency"       : 14,
+        "Language"      : 26,
+        "Visospatial"   : 16 
+        }
 
-if ace_score > 88:
-    print("The ACE score is within the normal range.")
+    #empty dictionary to store answers 
+    user_answers = {}
 
-elif ace_score > 83:
-    print("The ACE score is borderline or inconclusive. Further evaluation is needed.")
+    #loop through the categories with maximums 
+    for category, maximum in limits.items():
+        user_answers[category] = request_score(category, maximum)
 
-else:
-    print("The ACE score is below the normal range. Further clinical assessment may be needed.")
+    #calculate the total 
+    ace_score = sum(user_answers.values())
+
+    evaluate_score(ace_score)
+
+main()
