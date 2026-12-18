@@ -4,17 +4,6 @@ import streamlit as st
 st.title("ACE-3 Test")
 st.caption("Enter the scores for the ACE-3 test to find out the results of the test and get a recommendation")
 
-#Validate score function 
-def validate_score(value, maximum):
-
-    if not isinstance(value, int):
-        raise ValueError("Not an integer! Please enter an integer.")
-
-    if not (0 <= value <= maximum):
-        raise ValueError(f"Please enter a score between 0 and {maximum}. ")
-
-    return value
-
 #question function
 def request_score(category, maximum):
 
@@ -24,7 +13,7 @@ def request_score(category, maximum):
             max_value=maximum,
             step=1
         )
-        return validate_score(value, maximum)
+        return value
 
 #answer function
 def evaluate_score(ace_score):
