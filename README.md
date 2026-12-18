@@ -39,11 +39,16 @@ Using the streamlit functionality it restricts user input to whole numbers betwe
 This defines the total results, and gives a recommendation based on the score. 
 It has three answer options: 
 89-100 
+![Score below normal range](guide-assets/normal_range.png)
+**Figure 2:** User Screenshot showing the message display when score is 89-100 - results within normal range
 
 84-88 
+![Score below normal range](guide-assets/inconclusive.png)
+**Figure 3:** User Screenshot showing the message display when score is 84-88 - results inconclusive. 
+
 83 and below 
 ![Score below normal range](guide-assets/below.png)
-**Figure 4:** User Screenshot showing the message display when scores 83 or below. 
+**Figure 4:** User Screenshot showing the message display when scores 83 or below - results below normal range.
 
 ## How the code works 
 1. imports streamlit
