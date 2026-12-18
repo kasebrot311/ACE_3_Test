@@ -18,3 +18,35 @@ This will then total the results and give a recommendation.
 You can update the 5 score results, to refresh your calculations press the 'calculate results' button and it will refresh the calcualtion and recommendation. 
 ![User Screenshot](guide-assets/Ace3.png)
 **Figure 1:** User Screenshot showing the app when first loaded
+
+# Technical Documentation
+## Requirements 
+For this application I used Basic Visual Studio to code in Python to programme. 
+I used Streamlit to host and visualise the programme. 
+I used a Web browser to access the completed Streamlit app. 
+
+## code flow 
+### 1. import streamlit
+Firstly the app installs streamlist as st to use throughout the app, for app visualisation.
+It creates the title and caption of the app. 
+
+### 2. question function
+Secondly I set up a function that creates the questions of the website.
+It repeats the question for each of the 5 skill caregories, and sets a maximum.
+Using the streamlit functionality it restricts user input to whole numbers between 0 and the maximum set.
+
+### 3. Answer function 
+This defines the total results, and gives a recommendation based on the score. 
+It has three answer options: 
+89-100 
+
+84-88 
+83 and below 
+![Score below normal range](guide-assets/below.png)
+**Figure 4:** User Screenshot showing the message display when scores 83 or below. 
+
+## How the code works 
+1. imports streamlit
+2. requests user input
+3. dictionary defines upper limit for scores
+4. when button is pressed the result is calculatd, value is evaluated and recommendation is given 
