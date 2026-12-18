@@ -22,6 +22,7 @@ def request_score(category, maximum):
     while True:
         value = st.number_input(
             label=f"What is the {category} score? (0-{maximum})"
+        )
         try:
             vvalue = validate_score(value, maximum)
             return vvalue
