@@ -28,8 +28,8 @@ To run the application locally, Python 3 and the Streamlit library must be insta
 
 ## Code Flow 
 ### 1. Import streamlit
-Firstly the app imports streamlist as st to use throughout the app, for app visualisation.
-It creates the title and caption of the app. 
+Firstly, the application imports the Streamlit library as st, allowing Streamlit functions to be used throughout the programme.
+The application then uses st.title() and st.caption() to display the title and description at the top of the page.
 
 ### 2. Question Function
 The question function, request_score(), creates the input fields for the five assessment categories.
