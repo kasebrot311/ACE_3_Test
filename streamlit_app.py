@@ -24,7 +24,7 @@ def request_score(category, maximum):
             max_value=maximum,
             step=1
         )
-            return validate_score(value, maximum)
+        return validate_score(value, maximum)
 
 #answer function
 def evaluate_score(ace_score):
