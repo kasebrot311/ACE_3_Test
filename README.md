@@ -26,7 +26,7 @@ I used the Streamlit library to create the interactive web interface, allowing u
 The completed application can be accessed through a web browser.
 To run the application locally, Python 3 and the Streamlit library must be installed.
 
-## code flow 
+## Code Flow 
 ### 1. Import streamlit
 Firstly the app imports streamlist as st to use throughout the app, for app visualisation.
 It creates the title and caption of the app. 
