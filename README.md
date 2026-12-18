@@ -18,3 +18,15 @@ This will then total the results and give a recommendation.
 You can update the 5 score results, to refresh your calculations press the 'calculate results' button and it will refresh the calcualtion and recommendation. 
 ![User Screenshot](guide-assets/Ace3.png)
 **Figure 1:** User Screenshot showing the app when first loaded
+
+## Technical Documentation
+Technical documentation explains how the project works behind the scenes. It focuses on the technologies used, the structure of the code, and the steps required to install, run, and maintain the app. This section is written for developers.
+### Clone the repo
+To start working with the existing app, you can clone it. 
+It allows you to view, edit, and run the app locally just as it exists online, while keeping your own changes separate, on your computer.
+Use the copy button in the top-right corner of the code block below to copy the entire command, then paste it into your terminal to create a local copy of the project.
+
+```bash
+git clone https://github.com/kasebrot311/ACE_3_Test/.git
+```
+You can also open [Visual Studio Code](https://code.visualstudio.com/) manually and select `File/Open Folder' to find your cloned app.
